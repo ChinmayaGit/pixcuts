@@ -1,0 +1,18 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable ic_launcher_monochrome
+id widget_icon
+id widget_label
+id widget_root
+layout widget_app_icon
+mipmap ic_launcher
+mipmap ic_launcher_adaptive_back
+mipmap ic_launcher_adaptive_fore
+mipmap ic_launcher_round
+string app_name
+style Theme.Pixcuts
+xml backup_rules
+xml data_extraction_rules
+xml pixcuts_widget_info

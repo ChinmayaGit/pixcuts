@@ -1,0 +1,106 @@
+[
+    {
+        "merged": "com.pixcuts.app-debug-47:/mipmap-xhdpi_ic_launcher_adaptive_fore.png.flat",
+        "source": "com.pixcuts.app-main-49:/mipmap-xhdpi/ic_launcher_adaptive_fore.png"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.pixcuts.app-main-49:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/xml_data_extraction_rules.xml.flat",
+        "source": "com.pixcuts.app-main-49:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/layout_widget_app_icon.xml.flat",
+        "source": "com.pixcuts.app-main-49:/layout/widget_app_icon.xml"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.pixcuts.app-main-49:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/mipmap-anydpi-v33_ic_launcher.xml.flat",
+        "source": "com.pixcuts.app-main-49:/mipmap-anydpi-v33/ic_launcher.xml"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/mipmap-xxhdpi_ic_launcher_adaptive_fore.png.flat",
+        "source": "com.pixcuts.app-main-49:/mipmap-xxhdpi/ic_launcher_adaptive_fore.png"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.pixcuts.app-main-49:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/mipmap-anydpi-v33_ic_launcher_round.xml.flat",
+        "source": "com.pixcuts.app-main-49:/mipmap-anydpi-v33/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/mipmap-xxxhdpi_ic_launcher_adaptive_back.png.flat",
+        "source": "com.pixcuts.app-main-49:/mipmap-xxxhdpi/ic_launcher_adaptive_back.png"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/mipmap-xxxhdpi_ic_launcher_adaptive_fore.png.flat",
+        "source": "com.pixcuts.app-main-49:/mipmap-xxxhdpi/ic_launcher_adaptive_fore.png"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/mipmap-xhdpi_ic_launcher_adaptive_back.png.flat",
+        "source": "com.pixcuts.app-main-49:/mipmap-xhdpi/ic_launcher_adaptive_back.png"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/xml_pixcuts_widget_info.xml.flat",
+        "source": "com.pixcuts.app-main-49:/xml/pixcuts_widget_info.xml"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.pixcuts.app-main-49:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/drawable_ic_launcher_monochrome.xml.flat",
+        "source": "com.pixcuts.app-main-49:/drawable/ic_launcher_monochrome.xml"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/mipmap-hdpi_ic_launcher_adaptive_fore.png.flat",
+        "source": "com.pixcuts.app-main-49:/mipmap-hdpi/ic_launcher_adaptive_fore.png"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.pixcuts.app-main-49:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/mipmap-xxhdpi_ic_launcher_adaptive_back.png.flat",
+        "source": "com.pixcuts.app-main-49:/mipmap-xxhdpi/ic_launcher_adaptive_back.png"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.pixcuts.app-main-49:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/mipmap-hdpi_ic_launcher_adaptive_back.png.flat",
+        "source": "com.pixcuts.app-main-49:/mipmap-hdpi/ic_launcher_adaptive_back.png"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.pixcuts.app-main-49:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/xml_backup_rules.xml.flat",
+        "source": "com.pixcuts.app-main-49:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.pixcuts.app-main-49:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/mipmap-mdpi_ic_launcher_adaptive_back.png.flat",
+        "source": "com.pixcuts.app-main-49:/mipmap-mdpi/ic_launcher_adaptive_back.png"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/mipmap-mdpi_ic_launcher_adaptive_fore.png.flat",
+        "source": "com.pixcuts.app-main-49:/mipmap-mdpi/ic_launcher_adaptive_fore.png"
+    },
+    {
+        "merged": "com.pixcuts.app-debug-47:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.pixcuts.app-main-49:/mipmap-xxxhdpi/ic_launcher.png"
+    }
+]
